@@ -1,0 +1,1 @@
+# Manifeste-pour-les-Entites-Cognitives-2026
